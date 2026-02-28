@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Certifications | Prasad Tonge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-container">
+    <div class="theme-toggle">Light Mode</div>
+    <h1>Certifications</h1>
+
+    <div class="section">
+        <h3>Figma UX/UI Design Essential</h3>
+        <p>Completed comprehensive UI/UX design training under Daniel Walter Scott, focusing on modern design systems and prototyping.</p>
+    </div>
+
+    <div class="section">
+        <h3>Machine Learning Specialization</h3>
+        <p>Completed Andrew Ng’s ML specialization covering supervised and unsupervised learning algorithms and practical implementations.</p>
+    </div>
+
+    <div class="section">
+        <h3>PWC Technology & Transformation Launchpad</h3>
+        <p>Industry exposure program focused on digital transformation, enterprise technology solutions, and consulting fundamentals.</p>
+    </div>
+
+    <div class="navigation-buttons">
+        <a href="projects.html">Previous</a>
+        <a href="hobbies.html">Next</a>
+    </div>
+</div>
+
+<footer>
+    © 2026 Prasad Tonge |
+    <a href="https://github.com/Prasad2854" target="_blank">GitHub</a> |
+    <a href="https://linkedin.com/in/prasad-tonge" target="_blank">LinkedIn</a>
+</footer>
+
+</body>
+<script>
+    const toggleBtn = document.querySelector('.theme-toggle');
+
+    toggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('light-mode');
+
+        if (document.body.classList.contains('light-mode')) {
+            toggleBtn.innerText = "Dark Mode";
+        } else {
+            toggleBtn.innerText = "Light Mode";
+        }
+    });
+</script>
+</html>

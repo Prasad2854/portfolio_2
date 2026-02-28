@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prasad Tonge | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="theme-toggle">Light Mode</div>
+<section class="landing">
+    <h1 style="text-align: center;">Hello, I'm <span>Prasad Tonge</span></h1>
+    <p style="text-align: center;">Full Stack Developer | AWS Enthusiast</p>
+
+    <div class="buttons">
+
+        <div class="preview-wrapper">
+            <a href="skills.html">Skills</a>
+            <div class="preview-card">
+                <h4>Skills Overview</h4>
+                <p>Java, JavaScript, React, Node.js, AWS & ML concepts.</p>
+            </div>
+        </div>
+    
+        <div class="preview-wrapper">
+            <a href="education.html">Education</a>
+            <div class="preview-card">
+                <h4>Academic Background</h4>
+                <p>B.Tech Computer Technology | CGPA 8.29</p>
+            </div>
+        </div>
+    
+        <div class="preview-wrapper">
+            <a href="projects.html">Projects</a>
+            <div class="preview-card">
+                <h4>Major Projects</h4>
+                <p>Chat App, E-Commerce Deployment, Healthcare System.</p>
+            </div>
+        </div>
+    
+        <div class="preview-wrapper">
+            <a href="certifications.html">Certifications</a>
+            <div class="preview-card">
+                <h4>Professional Certifications</h4>
+                <p>Machine Learning, UX Design, PWC Launchpad.</p>
+            </div>
+        </div>
+    
+        <div class="preview-wrapper">
+            <a href="hobbies.html">Hobbies</a>
+            <div class="preview-card">
+                <h4>Personal Interests</h4>
+                <p>Chess strategy & Classical Tabla practice.</p>
+            </div>
+        </div>
+    
+    </div>
+</section>
+
+<footer>
+    © 2026 Prasad Tonge |
+    <a href="https://github.com/Prasad2854" target="_blank">GitHub</a> |
+    <a href="https://linkedin.com/in/prasad-tonge" target="_blank">LinkedIn</a>
+</footer>
+
+</body>
+<script>
+    const toggleBtn = document.querySelector('.theme-toggle');
+
+    toggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('light-mode');
+
+        if (document.body.classList.contains('light-mode')) {
+            toggleBtn.innerText = "Dark Mode";
+        } else {
+            toggleBtn.innerText = "Light Mode";
+        }
+    });
+</script>
+</html>

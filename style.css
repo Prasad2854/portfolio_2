@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+:root {
+    --bg-gradient: linear-gradient(135deg, #0f172a, #1e293b, #0f172a);
+    --text-color: #ffffff;
+    --accent: #38bdf8;
+    --card-bg: rgba(255, 255, 255, 0.08);
+    --border-color: rgba(255, 255, 255, 0.15);
+}
+
+.light-mode {
+    --bg-gradient: linear-gradient(135deg, #f1f5f9, #e2e8f0, #f8fafc);
+    --text-color: #0f172a;
+    --accent: #2563eb;
+    --card-bg: rgba(0, 0, 0, 0.05);
+    --border-color: rgba(0, 0, 0, 0.1);
+}
+
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+    background: var(--bg-gradient);
+    background-size: 400% 400%;
+    animation: gradientMove 15s ease infinite;
+    color: var(--text-color);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.4s ease;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* TOGGLE BUTTON */
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    transition: 0.3s ease;
+}
+
+.theme-toggle:hover {
+    background: var(--accent);
+    color: white;
+}
+
+/* PAGE CONTAINER */
+.page-container {
+    width: 70%;
+}
+
+/* TITLES */
+.page-container h1,
+.landing h1 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.landing span,
+.page-container h1 {
+    background: linear-gradient(90deg, var(--accent), #60a5fa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* SECTIONS */
+.section {
+    margin-bottom: 18px;
+}
+
+.section h3 {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.section p,
+.section li {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    opacity: 0.85;
+}
+
+/* BUTTONS */
+.buttons,
+.navigation-buttons {
+    margin-top: 20px;
+}
+
+.buttons a,
+.navigation-buttons a {
+    text-decoration: none;
+    margin: 6px;
+    padding: 8px 18px;
+    font-size: 0.85rem;
+    background: var(--card-bg);
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    transition: 0.3s ease;
+}
+
+.buttons a:hover,
+.navigation-buttons a:hover {
+    background: var(--accent);
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    position: absolute;
+    bottom: 15px;
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+footer a {
+    color: var(--accent);
+    text-decoration: none;
+    margin: 0 6px;
+}
+
+
+/* ===== PREVIEW WRAPPER ===== */
+.preview-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+/* ===== PREVIEW CARD ===== */
+.preview-card {
+    position: absolute;
+    top: 45px;
+    left: 50%;
+    transform: translateX(-50%) scale(0.9);
+    width: 220px;
+    padding: 15px;
+    border-radius: 15px;
+
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    backdrop-filter: blur(15px);
+
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s ease;
+    font-size: 0.75rem;
+}
+
+/* SHOW ON HOVER */
+.preview-wrapper:hover .preview-card {
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+}
+
+/* Mini Title */
+.preview-card h4 {
+    font-size: 0.8rem;
+    margin-bottom: 5px;
+    color: var(--accent);
+}
+
+/* Mini Text */
+.preview-card p {
+    font-size: 0.7rem;
+    opacity: 0.8;
+}

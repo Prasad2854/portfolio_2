@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Projects | Prasad Tonge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-container">
+    <div class="theme-toggle">Light Mode</div>
+    <h1>Projects</h1>
+
+    <div class="section">
+        <h3>Chat Application (Socket.IO)</h3>
+        <p>Real-time chat app built using Node.js, Express and Socket.IO with responsive UI.</p>
+    </div>
+
+    <div class="section">
+        <h3>E-Commerce Website Deployment</h3>
+        <p>React frontend, Node backend, JWT authentication, MongoDB. Deployed on AWS EC2 with Nginx and PM2.</p>
+    </div>
+
+    <div class="section">
+        <h3>Healthcare Academic Project</h3>
+        <p>System addressing insufficient patient follow-up services after discharge.</p>
+    </div>
+
+    <div class="navigation-buttons">
+        <a href="education.html">Previous</a>
+        <a href="certifications.html">Next</a>
+    </div>
+</div>
+
+<footer>
+    © 2026 Prasad Tonge |
+    <a href="https://github.com/Prasad2854" target="_blank">GitHub</a> |
+    <a href="https://linkedin.com/in/prasad-tonge" target="_blank">LinkedIn</a>
+</footer>
+
+</body>
+<script>
+    const toggleBtn = document.querySelector('.theme-toggle');
+
+    toggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('light-mode');
+
+        if (document.body.classList.contains('light-mode')) {
+            toggleBtn.innerText = "Dark Mode";
+        } else {
+            toggleBtn.innerText = "Light Mode";
+        }
+    });
+</script>
+</html>
